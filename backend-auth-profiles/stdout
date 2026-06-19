@@ -1,0 +1,313 @@
+restart_syscall(<... resuming interrupted read ...>) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222500, tv_nsec=741337722}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222500, tv_nsec=993855267}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222501, tv_nsec=245978851}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222501, tv_nsec=498119251}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222501, tv_nsec=749794788}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222502, tv_nsec=1984737}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222502, tv_nsec=255051500}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222502, tv_nsec=507537498}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222502, tv_nsec=760346580}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222503, tv_nsec=11992882}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222503, tv_nsec=263583488}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222503, tv_nsec=515634150}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222503, tv_nsec=767691588}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222504, tv_nsec=19956749}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222504, tv_nsec=271818635}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222504, tv_nsec=523513619}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222504, tv_nsec=775329152}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222505, tv_nsec=26960286}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222505, tv_nsec=278660668}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222505, tv_nsec=530735401}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222505, tv_nsec=783002953}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222506, tv_nsec=34909143}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222506, tv_nsec=286612682}, FUTEX_BITSET_MATCH_ANY) = -1 ETIMEDOUT (Connection timed out)
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 7
+newfstatat(7, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(7, 0x5e2eb75b9550 /* 25 entries */, 32768) = 640
+openat(AT_FDCWD, "/home", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 8
+newfstatat(8, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(8, 0x5e2eb76aea00 /* 4 entries */, 32768) = 120
+openat(AT_FDCWD, "/home/vsryarora6879", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 EACCES (Permission denied)
+close(8)                                = 0
+close(7)                                = 0
+getpid()                                = 27130
+write(2, "error walking file system: Permi"..., 95) = 95
+futex(0x5e2eb694ed60, FUTEX_WAIT_BITSET_PRIVATE, 0, {tv_sec=222506, tv_nsec=538304459}, FUTEX_BITSET_MATCH_ANY <detached ...>

@@ -1,0 +1,65 @@
+version: '3'
+
+services:
+  api-server:
+    build:
+      context: .
+    container_name: app
+    image: backend-auth
+    restart: unless-stopped
+    networks:
+      - app-network
+    ports:
+      - '8000'
+      
+  nginx-server:
+    image: nginx:latest
+    container_name: nginx-server
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - web-root:/var/www/html
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      # - ./nginx/server.conf:/etc/nginx/conf.d/default.conf
+      - ./nginx/server-certbot.conf:/etc/nginx/conf.d/default.conf
+      - certbot-etc:/etc/letsencrypt
+      - certbot-var:/var/lib/letsencrypt
+      - dhparam:/etc/ssl/certs
+    depends_on:
+      - api-server
+    networks:
+      - app-network
+
+  certbot:
+    image: certbot/certbot
+    container_name: certbot
+    volumes:
+      - certbot-etc:/etc/letsencrypt
+      - certbot-var:/var/lib/letsencrypt
+      - web-root:/var/www/html
+    depends_on:
+      - nginx-server
+    command: certonly --webroot --webroot-path=/var/www/html --email voice.myworld@gmail.com --agree-tos --no-eff-email --force-renewal -d auth.joinmyworld.live	
+    # command: certonly --webroot --webroot-path=/var/www/html --email voice.myworld@gmail.com --agree-tos --no-eff-email --staging -d auth.joinmyworld.live
+
+volumes:
+  certbot-etc:
+  certbot-var:
+  web-root:
+    driver: local
+    driver_opts:
+      type: none
+      device: /home/ubuntu/backend-auth_profiles/views/
+      o: bind
+  dhparam:
+    driver: local
+    driver_opts:
+      type: none
+      device: /home/ubuntu/backend-auth_profiles/dhparam/
+      o: bind
+
+networks:
+  app-network:
+    driver: bridge

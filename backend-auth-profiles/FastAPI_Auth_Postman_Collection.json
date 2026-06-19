@@ -1,0 +1,539 @@
+{
+  "info": {
+    "_postman_id": "bba55c7b-0acd-4722-a4e3-93cbb38b5407",
+    "name": "FastAPI Auth Profiles API",
+    "description": "This collection contains all API endpoints of the FastAPI/Starlette Authentication and Profiles system.\n\n### Variable Setup:\n- `baseUrl`: Base URL of the API (Default: `http://127.0.0.1:8000/api`)\n- `token`: Bearer access token for authenticated requests.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000/api",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0eXAiOiJhY2Nlc3MiLCJleHAiOjE3ODEwODkxOTYuNzYzODE2LCJpZCI6IjZhMjA4MTFhMmIyNWUxNzdmZmEwZGM3YyIsImp0aSI6InBvc3RtYW4tdGVzdC1qdGkifQ.283Z1ZjhM8V3coYo9RxlCsFHtav7zizBk_tYAK34i5E",
+      "type": "string"
+    },
+    {
+      "key": "testUserId",
+      "value": "6a20811a2b25e177ffa0dc7c",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Google Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"auth_token\": \"YOUR_GOOGLE_ID_TOKEN\",\n  \"device_id\": \"postman-device-123\",\n  \"fcm_token\": \"postman-fcm-123\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/google",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "google"
+              ]
+            },
+            "description": "Authenticates a Google account. The client must pass the Google `id_token` as the `auth_token`."
+          }
+        },
+        {
+          "name": "Refresh Token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refresh\": \"YOUR_REFRESH_TOKEN\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/refresh",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "refresh"
+              ]
+            },
+            "description": "Refreshes the Access Token using a valid Refresh Token."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Profile",
+      "item": [
+        {
+          "name": "Get Own Profile",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile"
+              ]
+            },
+            "description": "Retrieves the authenticated user's profile."
+          }
+        },
+        {
+          "name": "Update Channel Name",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"channel_name\": \"happy_coder\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile"
+              ]
+            },
+            "description": "Accepts a new unique channel name for the user."
+          }
+        },
+        {
+          "name": "Update Profile Details",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Happy Coder\",\n  \"bio\": \"Passionate developer building with FastAPI\",\n  \"web_address\": \"https://github.com\",\n  \"location\": \"San Francisco\",\n  \"profile_picture\": \"https://example.com/pic.jpg\",\n  \"area_of_expert\": [\n    {\n      \"text\": \"Software Engineering\",\n      \"category\": {\n        \"slug\": \"tech\",\n        \"name\": \"Technology\"\n      },\n      \"subcategory\": {\n        \"slug\": \"backend\",\n        \"name\": \"Backend\"\n      }\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile"
+              ]
+            },
+            "description": "Updates profile details (bio, website, location, expert categories, etc.)."
+          }
+        },
+        {
+          "name": "Upload Profile Picture (S3)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "display_picture",
+                  "type": "file",
+                  "description": "Upload a JPG/PNG file"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/profile/picture",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                "picture"
+              ]
+            },
+            "description": "Uploads the user's profile picture directly to S3 and updates the DB entry."
+          }
+        },
+        {
+          "name": "Delete User Account",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile"
+              ]
+            },
+            "description": "Permanently deletes the authenticated user's account."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Public Profiles & Media",
+      "item": [
+        {
+          "name": "Get Public Profile",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "description": "Optional (loose auth)"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/public?id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "public"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Fetches another user's profile details. Marks `is_following` if the calling user follows them."
+          }
+        },
+        {
+          "name": "Get Profile Media",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/profile/media?id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                "media"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Gets all rooms/videos uploaded/created by a user."
+          }
+        },
+        {
+          "name": "Get Profile Live Media",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/profile/media/live?id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                "media",
+                "live"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Gets all currently live rooms for a user."
+          }
+        },
+        {
+          "name": "Get Profile Upcoming Media",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/profile/media/upcoming?id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                "media",
+                "upcoming"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Gets scheduled/upcoming rooms for a user."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Follow & Connections",
+      "item": [
+        {
+          "name": "Get Followers",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/follower?id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "follower"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Gets list of followers for a user."
+          }
+        },
+        {
+          "name": "Get Following",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/following?id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "following"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Gets list of users followed by a user."
+          }
+        },
+        {
+          "name": "Follow User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"USER_ID_TO_FOLLOW\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/following",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "following"
+              ]
+            },
+            "description": "Follows a target user. Automatically marks profile as verified if follower count crosses 1000."
+          }
+        },
+        {
+          "name": "Unfollow User",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"USER_ID_TO_UNFOLLOW\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/following",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "following"
+              ]
+            },
+            "description": "Unfollows a target user."
+          }
+        },
+        {
+          "name": "Get Mutual Friends",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/get_friends?user_id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "get_friends"
+              ],
+              "query": [
+                {
+                  "key": "user_id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Gets mutual friends (users who both follow each other)."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recommendations & Discovery",
+      "item": [
+        {
+          "name": "Get Top Profiles",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/top-profiles?user_id={{testUserId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "top-profiles"
+              ],
+              "query": [
+                {
+                  "key": "user_id",
+                  "value": "{{testUserId}}"
+                }
+              ]
+            },
+            "description": "Returns top ranked profiles based on follower size and rooms created, prioritized by user/device interests."
+          }
+        },
+        {
+          "name": "Get Recommended People",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/related_figures",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "related_figures"
+              ]
+            },
+            "description": "Gets personalized recommended users based on shared categories in profile."
+          }
+        },
+        {
+          "name": "Onboard Device User (Save Interests)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"device_id\": \"postman-device-123\",\n  \"language\": \"en\",\n  \"categories\": {\n    \"tech\": {\n      \"backend\": [\n        \"fastapi\",\n        \"python\"\n      ]\n    }\n  },\n  \"profile_of_interest\": []\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/device/user",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "device",
+                "user"
+              ]
+            },
+            "description": "Saves onboarding options (language, categories interest) for a device. Merged on login/register."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+version: '3.9'
+
+services:
+  app:
+    build: 
+      context: .
+    restart: unless-stopped
+    networks:
+      - app-network
+    volumes:
+      - ./app:/app
+    ports:
+      - '8000:8000'
+    #command: uvicorn main:runserver
+    command: python main.py runserver --host 0.0.0.0 --port 8000
+
+  nginx:
+    build: ./nginx
+    restart: unless-stopped
+    networks:
+      - app-network
+    ports:
+      - '80:80'
+      - '443:443'
+    depends_on:
+      - app
+    volumes:
+      - /etc/letsencrypt/live/auth.joinmyworld.xyz:/etc/letsencrypt/live/auth.joinmyworld.xyz
+      - /etc/letsencrypt/archive/auth.joinmyworld.xyz:/etc/letsencrypt/archive/auth.joinmyworld.xyz
+      - /etc/letsencrypt/privkey.pem:/etc/letsencrypt/privkey.pem
+
+volumes:
+  app-data: {}
+  letsencrypt: {}
+
+networks:
+  app-network:
+    driver: bridge
